@@ -116,15 +116,3 @@ A correct answer alone doesn't prove a tool was used. In ADK Web, open the **eve
 ## Note on production
 
 ADK Web is a development and debugging tool, not a production deployment. Deploying an agent is a separate step with its own security work.
-
-## Resources
-
-- [ADK Python quickstart](https://adk.dev/get-started/python/)
-- [ADK agents](https://adk.dev/agents/llm-agents/)
-- [Custom function tools](https://adk.dev/tools-custom/function-tools/)
-- [Gemini models list](https://ai.google.dev/gemini-api/docs/models)
-- [Google Skills: ADK learning path](https://www.skills.google/paths/3545)
-
-## Acknowledgments
-
-Workshop by GDG on Campus, Towson University.
